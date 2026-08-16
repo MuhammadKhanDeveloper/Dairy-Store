@@ -8,7 +8,7 @@ The website allows users to browse products, add products to the shopping cart, 
 
 ## 🚀 Live Demo
 
-🌐 **[Visit Dairy Store](https://muhammadkhandeveloper.github.io/Dairy-Store/)**
+[🚀 View Dairy Store](https://MuhammadKhanDeveloper.github.io/Dairy-Store/)
 
 📂 **[View GitHub Repository](https://github.com/MuhammadKhanDeveloper/Dairy-Store)**
 

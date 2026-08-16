@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "home": "https://muhammadkhandeveloper.github.io/Dairy-Store/",
+  "home": "https://MuhammadKhanDeveloper.github.io/Dairy-Store/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
