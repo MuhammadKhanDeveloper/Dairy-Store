@@ -1,0 +1,46 @@
+[
+    {
+        "id":1,
+        "name": "chocolate",
+        "price":"$5",
+        "image":"images/ORANGINAL_PRODUCT_3-removebg-preview.png"
+    },
+    
+    {
+        "id":2,
+        "name": "chocolate2",
+        "price":"$10",
+        "image":"images/feastables_chocolate_PRODUCT_1-removebg-preview.png"
+    },
+    
+    {
+        "id":3,
+        "name": "chocolate3",
+        "price":"$15",
+       "image":"images/FEASTANBLES_PRODUCT_2-removebg-preview.png"
+    },
+    
+    {
+        "id":4,
+        "name": "chocolate4",
+        "price":"$20",
+        "image":"images/FEASTANBLES_PRODUCT_2-removebg-preview.png"
+    },
+    
+    {
+        "id":5,
+        "name": "chocolate5",
+        "price":"$25",
+       "image":"images/ORANGINAL_PRODUCT_1-removebg-preview.png"
+    },
+    
+    {
+        "id":6,
+        "name": "chocolate6",
+        "price":"$30",
+       "image":"images/silk-removebg-preview.png"
+    }
+    
+ 
+   
+]

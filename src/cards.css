@@ -1,0 +1,283 @@
+
+#button {
+    border: none;
+    
+    width: fit-content;
+    height: fit-content;
+    padding: 5px;
+    margin:15px 0px;
+    position: fixed;
+    border-radius: 20%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.123);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#button a{
+    text-decoration: none;
+    color: black;
+    font-size: 10px;
+    
+}
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.gride{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+     gap: 20px;
+     align-items: center;
+     justify-content: center;
+     text-align: center;
+}
+
+.text-center{
+    text-align: center;
+    text-decoration: none;
+}
+
+.card-list{
+    margin-top: 50px;
+}
+.card-btn{
+
+
+     background: radial-gradient(circle,  #5bc8f7 80%); 
+  border: none;
+  padding: 0.5rem 1rem;
+ 
+  font-size: 10px;
+  font-weight: bold;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+     text-decoration: none;
+}
+.order-card{
+    flex: 1;
+    flex-basis: 300px;
+    background-color: beige;
+    border: 1px solid black;
+    padding: 0 1rem 2rem 1rem;
+    box-shadow: rgba(0, 0, 0, 0.05) 8px 8px 8px,
+    rgba(0, 0, 0, 0.05) 8px 8px 8px inset;
+    border-radius: 10px;
+  
+  
+ 
+}
+.order-card img{
+    width: 10rem;
+    filter: drop-shadow(rgba(0, 0, 0, 0.183) 0 10px 10px);
+}
+h4{
+    font-size: 1.3rem;
+}
+.order-card .price{
+    font-size: 1.2rem;
+    padding: 1.2rem 0 1.5rem 0;
+}
+
+
+
+.cart-tab{
+    background-color: antiquewhite;
+    position: fixed;
+    inset: 0 -500px 0 auto;
+    width: 25rem;
+    padding-block: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 99;
+    box-shadow: -10px -10px 20px rgba(0, 0, 0, 0.123);
+    transition: .3s ease-in-out;
+}
+.cart-tab-active{
+    inset: 0 0 0 auto;
+}
+
+.cart-list{
+    flex: 1;
+    width: 100%;
+    margin: 1.5rem;
+    overflow: auto;
+}
+.cart-list::-webkit-scrollbar{
+    width: 0;
+}
+
+.total-container{
+    width: 100%;
+    background-color: azure;
+   text-align: center;
+   margin-block: 1rem;
+   padding-block: 1rem;
+}
+.total-container h4{
+    display:inline-block;
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+
+.item{
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    padding: .7rem 1rem;
+    margin-top: 1.7rem;
+    transition:all .5s ease-in-out;
+}
+
+.item.slide-out{
+    transform: translateX(50%);
+}
+.cart-list .item:nth-child(even){
+    background-color: aliceblue;
+}
+
+.item .details{
+    flex: 2;
+}
+
+.item .item-image img{
+    width: 5rem;
+}
+.item h4{
+    font-size: 1.2rem;
+    font-weight: 200;
+    color: rgba(35, 35, 55, 0.582);
+}
+.item .item-total{
+    font-weight: 400;
+    margin-top: .3rem;
+}
+.quantity-btn  {
+  
+    border-radius: 50%;
+    padding: .2rem .2rem;
+    aspect-ratio: 1;
+    line-height: 1.7rem;
+}
+.quantity-btn button{
+   
+    border-radius: 10px;
+    padding: .3rem .3rem;
+    border: none;
+}
+ .quantity-value{
+    font-size: 1rem;
+    font-weight: 300;
+    color: black;
+    margin-inline: .6rem;
+
+}
+.count{
+    border-radius: 100px;
+    width: 100%;
+    padding: 0rem .3rem;
+    
+    background-color: rgba(79, 79, 194, 0.395);
+
+}
+
+.storehbox .count{
+    color: white;
+}
+
+
+
+
+
+
+@media (max-width: 790px) and (min-width: 530px) {
+
+
+
+.shop-page .first{
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    
+}
+  .menu, .logo-toggle, .sideopen, .sidebarclose {
+    display: none !important;
+  }
+ 
+  .logo2{
+    display: none;
+  }
+
+ .storehbox{
+   
+    padding-bottom: 10px;
+   
+ }
+
+  .nav-bar {
+    width: 100%;
+    height: fit-content;
+    
+
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+ 
+
+
+
+
+
+
+  .gride {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);  
+    gap: 25px;
+    justify-items: center;
+    padding: 20px;
+  }
+
+  .order-card {
+    width: 90%;          
+    max-width: 340px;   
+    min-height: 220px;  
+    padding: 20px;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .order-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+  }
+
+.storehbox{
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+
+  
+}
+
+
+
+
+
+
